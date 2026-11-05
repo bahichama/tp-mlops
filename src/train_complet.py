@@ -8,7 +8,7 @@ from sklearn.metrics import (f1_score, precision_score, recall_score,
 
 n_estimators = int(sys.argv[1]); max_depth = int(sys.argv[2])
 
-mlflow.set_tracking_uri('http://127.0.0.1:5000')
+mlflow.set_tracking_uri('http://127.0.0.1:5002')
 mlflow.set_experiment('tp3-registre')
 
 df = pd.read_csv('data/transactions.csv')
