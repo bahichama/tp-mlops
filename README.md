@@ -18,7 +18,7 @@ Le dépôt contient 11 travaux pratiques (TP01 à TP10, plus le TP04 bis), chacu
 
 | TP | Sujet | Compte rendu |
 |---|---|---|
-| TP01 | Découverte des outils MLOps | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP01/README.md) |
+| TP01 | Découverte des outils MLOps | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP01/README.md) |
 | TP02 | Pipeline MLOps | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP02/README.md) |
 | TP03 | MLflow et Model Registry | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP03/README.md) |
 | TP04 | Versionnement des données avec DVC | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP04/README.md) |
