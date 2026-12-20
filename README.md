@@ -6,15 +6,15 @@ Ce dépôt rassemble mes travaux pratiques du module **MLOps et déploiement d'a
 
 ## Informations académiques
 
-- **Étudiant(e) :** [Ton nom et prénom]
-- **Établissement :** [Ton école]
-- **Classe :** [Ta classe]
+- **Étudiant(e) :** Bahi Chama
+- **Établissement :** EMSI
+- **Classe :** 5IASDR2
 - **Module :** MLOps et déploiement d'applications intelligentes
-- **Année universitaire :** [20XX-20XX]
+- **Année universitaire :** 2026/2027
 
 ## Comptes rendus
 
-Le dépôt contient [X] travaux pratiques (TP01 à TP11, plus le TP04 bis), chacun avec son compte rendu répondant aux questions de l'énoncé.
+Le dépôt contient 11 travaux pratiques (TP01 à TP10, plus le TP04 bis), chacun avec son compte rendu répondant aux questions de l'énoncé.
 
 | TP | Sujet | Compte rendu |
 |---|---|---|
@@ -64,7 +64,6 @@ Chaque TP a ses propres instructions dans son compte rendu et dans le README du 
 
 Ce dépôt ne contient pas les environnements virtuels, les caches, les secrets ni les dépendances téléchargées. Il faut réinstaller les dépendances à partir des fichiers de configuration de chaque TP (`requirements.txt`, `Dockerfile`, etc.).
 
-> ⚠️ Les services du TP10 volontairement vulnérables sont des démonstrations pédagogiques. À lancer uniquement dans un environnement de test isolé.
 
 ## Conclusion
 
