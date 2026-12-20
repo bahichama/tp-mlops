@@ -19,17 +19,17 @@ Le dépôt contient 11 travaux pratiques (TP01 à TP10, plus le TP04 bis), chacu
 | TP | Sujet | Compte rendu |
 |---|---|---|
 | TP01 | Découverte des outils MLOps | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP01/README.md) |
-| TP02 | Pipeline MLOps | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP02/README.md) |
-| TP03 | MLflow et Model Registry | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP03/README.md) |
-| TP04 | Versionnement des données avec DVC | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP04/README.md) |
-| TP04 bis | Git et équivalents DVC | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP04bis/README.md) |
-| TP05 | AutoML et Low-code (Orange, KNIME, FLAML) | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP05/README.md) |
-| TP06 | H2O AutoML et FLAML | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP06/README.md) |
-| TP07 | Automatisation avec Prefect et Node-RED | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP07/README.md) |
-| TP08 | Explicabilité (SHAP, LIME, InterpretML) | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP08/README.md) |
-| TP09 | Docker et Kubernetes | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP09/README.md) |
-| TP10 | Déploiement et sécurité d'une API REST | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP10/README.md) |
-| TP11 | Applications web et mobiles | [Voir](https://github.com/TON-PSEUDO/TON-DEPOT/blob/main/comptes-rendus/TP11/README.md) |
+| TP02 | Pipeline MLOps | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP02/README.md) |
+| TP03 | MLflow et Model Registry | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP03/README.md) |
+| TP04 | Versionnement des données avec DVC | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP04/README.md) |
+| TP04 bis | Git et équivalents DVC | [Voir](https://github.com/bahichama/tp-mlops/main/comptes-rendus/TP04bis/README.md) |
+| TP05 | AutoML et Low-code (Orange, KNIME, FLAML) | [Voir](https://github.com/bahichama/tp-mlops/TON-DEPOT/blob/main/comptes-rendus/TP05/README.md) |
+| TP06 | H2O AutoML et FLAML | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP06/README.md) |
+| TP07 | Automatisation avec Prefect et Node-RED | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP07/README.md) |
+| TP08 | Explicabilité (SHAP, LIME, InterpretML) | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP08/README.md) |
+| TP09 | Docker et Kubernetes | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP09/README.md) |
+| TP10 | Déploiement et sécurité d'une API REST | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP10/README.md) |
+| TP11 | Applications web et mobiles | [Voir](https://github.com/bahichama/tp-mlops/blob/main/comptes-rendus/TP11/README.md) |
 
 ## Technologies utilisées
 
