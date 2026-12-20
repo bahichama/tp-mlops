@@ -2,7 +2,7 @@ import subprocess, json, yaml, sys, mlflow
 
 BINOME = sys.argv[1]                       # ex. : python pipeline_defi.py binome-07
 P = yaml.safe_load(open('params.yaml'))
-mlflow.set_tracking_uri('http://127.0.0.1:5000')   # serveur commun de la salle
+mlflow.set_tracking_uri('http://127.0.0.1:5002')   # serveur commun de la salle
 mlflow.set_experiment('defi-tp2')
 
 with mlflow.start_run(run_name=BINOME):

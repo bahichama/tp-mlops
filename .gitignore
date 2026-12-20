@@ -3,3 +3,19 @@ __pycache__/
 mlflow.db
 mlartifacts/
 mlruns/
+
+# Environnements et caches
+.venv/
+__pycache__/
+.pytest_cache/
+mlruns/
+
+# Archives Docker et binaires lourds
+*.tar
+*.pkl
+*.pkcls
+
+# Données brutes (déjà suivies par DVC)
+data/transactions.csv
+data/transactions_fuite.csv
+data/prepare/
